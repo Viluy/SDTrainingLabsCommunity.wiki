@@ -16,6 +16,8 @@ Note that this contains MANY NSFW images. Be very careful about your surrounding
 
 #### November 6th 
 - **holographic texture** and **holographic fabric** will generate gorgeous pictures. ([Source](https://twitter.com/kinari_generate/status/1588539888311627778?s=20&t=56aP8XBBJ_my-IPtFdYhtg) ) Throw them alongside a "clothes" wildcard for a lot of fun.
+
+
 ![Holographic Twins](https://iili.io/p7bIuS.png)
 
 
